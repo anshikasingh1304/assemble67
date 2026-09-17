@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: skillswap
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
